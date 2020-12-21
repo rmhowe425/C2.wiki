@@ -10,5 +10,5 @@
 ## Static Design 
 ![Relay UML Design ](https://github.com/rmhowe425/C2/blob/Relay/Images/Repeater%20Static%20Design.png)
 
-## Design diagram
+## High-Level Design
 ![Design diagram](https://github.com/rmhowe425/C2/blob/Relay/Images/Relay%20Design%20Draft.png)
