@@ -12,3 +12,5 @@
 
 ## High-Level Design
 ![Design diagram](https://github.com/rmhowe425/C2/blob/Relay/Images/Relay%20Design%20Draft.png)
+
+* New nodes will call back to _Host (1)_ to determine who to associate with in order to act as a new endpoint / relay. 
