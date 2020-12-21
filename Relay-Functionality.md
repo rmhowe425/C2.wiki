@@ -9,6 +9,3 @@
 
 ## Static Design 
 ![Relay UML Design ](https://github.com/rmhowe425/C2/blob/Relay/Images/Repeater%20Static%20Design.png)
-
-## High level design of functionality
-![Functionality Design](https://github.com/rmhowe425/C2/blob/Relay/Artifacts/Relay%20Design%20Draft.png)
